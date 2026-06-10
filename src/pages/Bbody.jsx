@@ -1,15 +1,20 @@
 import { Link } from "react-router-dom";
+import { useState } from "react";
+import { backBodyPoints } from "../data/bodyData";
 import corpsOeilNuDos from "../assets/corps-peau-dos.png";
 
 export const Bbody = () => {
 
-    const backBodyPoints = [
-        {nom: "Nuque", top: "8%", left: "54%"},
-        {nom: "Dos", top: "30%", left: "54%"},
-        {nom: "Hanche", top: "38%", right: "27%"},
-        {nom: "Fesse", top: "44%", left: "45%"},
-        {nom: "Mollet", bottom: "25%", right: "28%"},
-    ]
+    const [partieActive, setPartieActive] = useState(null);
+    const gauche = [
+        "Nuque",
+        "Dos",
+        "Mollet",
+    ];
+    const droite = [
+        "Hanches",
+        "Fesses"
+    ];
 
     return (
         <div className="flex flex-col w-full max-w-7xl mx-auto gap-12">
@@ -40,17 +45,17 @@ export const Bbody = () => {
             <div className="flex flex-col lg:flex-row items-center justify-center gap-8 p-5 bg-white rounded-2xl">
                 {/* Eléments à gauche */}
                 <div className="flex flex-col items-center lg:items-start gap-8 lg:gap-14 text-lg md:text-xl lg:text-2xl">
-                    <h3 className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover">
-                        Nuque
-                    </h3>
-
-                    <h3 className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover">
-                        Dos
-                    </h3>
-
-                    <h3 className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover">
-                        Mollet
-                    </h3>
+                    {backBodyPoints
+                        .filter((point) => gauche.includes(point.nom))
+                        .map((point) => (
+                            <h3
+                                key={point.nom}
+                                onClick={() => setPartieActive(point)}
+                                className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover"
+                            >
+                                {point.nom}
+                            </h3>
+                        ))}
                 </div>
 
                 {/* Image */}
@@ -62,6 +67,7 @@ export const Bbody = () => {
                 {backBodyPoints.map((point) => (
                     <button
                         key={point.nom}
+                        onClick={() => setPartieActive(point)}
                         style={{
                             top: point.top,
                             left: point.left,
@@ -74,13 +80,17 @@ export const Bbody = () => {
 
                 {/* Eléments à droite */}
                 <div className="flex flex-col items-center lg:items-start gap-8 lg:gap-14 text-lg md:text-xl lg:text-2xl">
-                    <h3 className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover">
-                        Hanches
-                    </h3>
-
-                    <h3 className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover">
-                        Fesses
-                    </h3>
+                    {backBodyPoints
+                        .filter((point) => droite.includes(point.nom))
+                        .map((point) => (
+                            <h3
+                                key={point.nom}
+                                onClick={() => setPartieActive(point)}
+                                className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover"
+                            >
+                                {point.nom}
+                            </h3>
+                        ))}
                 </div>
 
             </div>
@@ -88,6 +98,19 @@ export const Bbody = () => {
                 <Link to="/body"><button className="w-52 p-2 h-auto border-none rounded-[50px] bg-text-footer-second_button text-2xl text-white shadow-form transition hover:bg-gray-400 hover:scale-110 cursor-pointer">Vue de face</button></Link>
                 <button className="w-52 p-2 h-auto border-none rounded-[50px] bg-button text-2xl text-white shadow-form transition hover:bg-hover hover:scale-110 cursor-pointer">Voir le quizz</button>
             </div>
+
+            {/*Modal*/}
+            {partieActive && (
+                <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50" onClick={() => setPartieActive(null)}>
+                    <div className=" bg-white rounded-xl p-6 w-[90%] max-w-md shadow-xl" onClick={(e) => e.stopPropagation()}>
+                        <p className="mb-6">
+                            {partieActive.description || "Description à venir."}
+                        </p>
+                        <button onClick={() => setPartieActive(null)} className="px-4 py-2 bg-button text-white rounded-lg cursor-pointer">Fermer
+                        </button>
+                    </div>
+                </div>
+            )}
         </div>
     );
 };
