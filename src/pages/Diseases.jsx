@@ -6,7 +6,7 @@ export const Diseases = () => {
     const [modal, setModal] = useState(null)
 
     useEffect(() => {
-        fetch("/data/Diseases.json")
+        fetch(`${import.meta.env.BASE_URL}data/Diseases.json`)
             .then((response) => response.json())
             .then((data) => setDiseases(data))
             .catch((error) => console.error(error));

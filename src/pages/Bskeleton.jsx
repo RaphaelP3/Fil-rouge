@@ -17,7 +17,7 @@ export const Bskeleton = () => {
     ]
 
     useEffect(() => {
-        fetch("/data/AnatomieData.json")
+        fetch(`${import.meta.env.BASE_URL}data/AnatomieData.json`)
             .then((response) => response.json())
             .then((data) => setBackSquelettePoints(data.backSquelettePoints))
             .catch((error) => console.error(error));

@@ -7,7 +7,7 @@ export const QuizzBody = () => {
     const [correction, setCorrection] = useState(false);;
 
     useEffect(() => {
-        fetch("/data/Quizz.json")
+        fetch(`${import.meta.env.BASE_URL}data/Quizz.json`)
             .then((response) => response.json())
             .then((data) => setQuestions(data.questions))
     }, []);

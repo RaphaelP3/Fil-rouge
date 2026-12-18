@@ -19,7 +19,7 @@ export const Muscles = () => {
     ]
 
     useEffect(() => {
-        fetch("/data/AnatomieData.json")
+        fetch(`${import.meta.env.BASE_URL}data/AnatomieData.json`)
             .then((response) => response.json())
             .then((data) => setMusclesPoints(data.musclesPoints))
             .catch((error) => console.error(error));
