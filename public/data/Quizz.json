@@ -1,0 +1,26 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "question" : "1. Quelle est la partie du corps située entre la tête et le thorax ? ",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 2,
+                    "texte": "Le bras",
+                    "correcte": false
+                },
+                {
+                    "id" : 3,
+                    "texte": "Le cou",
+                    "correcte": true
+                },
+                {
+                    "id" :4,
+                    "texte": "Le pied",
+                    "correcte": false
+                }
+            ] 
+        }
+    ]
+}

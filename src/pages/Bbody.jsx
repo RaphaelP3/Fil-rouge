@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
-import { backBodyPoints } from "../data/bodyData";
+import { useEffect, useState } from "react";
 import corpsOeilNuDos from "../assets/corps-peau-dos.png";
 
 export const Bbody = () => {
-
+    const [backBodyPoints, setBackBodyPoints] = useState([]);
     const [partieActive, setPartieActive] = useState(null);
     const gauche = [
         "Nuque",
@@ -15,6 +14,13 @@ export const Bbody = () => {
         "Hanches",
         "Fesses"
     ];
+
+    useEffect(() => {
+        fetch("/data/AnatomieData.json")
+            .then((response) => response.json())
+            .then((data) => setBackBodyPoints(data.backBodyPoints))
+            .catch((error) => console.error(error));
+    }, []);
 
     return (
         <div className="flex flex-col w-full max-w-7xl mx-auto gap-12">
@@ -60,22 +66,22 @@ export const Bbody = () => {
 
                 {/* Image */}
                 <div className="relative">
-                <img className="w-full max-w-55 md:max-w-70 lg:max-w-[320px] h-auto rounded-xl"
-                    src={corpsOeilNuDos}
-                    alt="Vue postérieur du corps humain"
-                />
-                {backBodyPoints.map((point) => (
-                    <button
-                        key={point.nom}
-                        onClick={() => setPartieActive(point)}
-                        style={{
-                            top: point.top,
-                            left: point.left,
-                            bottom: point.bottom,
-                            right: point.right
-                        }}
-                        className="lg:hidden absolute w-3 h-3 bg-red-500 rounded-full -translate-x-1/2 -translate-y-1/2 animate-pulse"/>
-  ))}
+                    <img className="w-full max-w-55 md:max-w-70 lg:max-w-[320px] h-auto rounded-xl"
+                        src={corpsOeilNuDos}
+                        alt="Vue postérieur du corps humain"
+                    />
+                    {backBodyPoints.map((point) => (
+                        <button
+                            key={point.nom}
+                            onClick={() => setPartieActive(point)}
+                            style={{
+                                top: point.top,
+                                left: point.left,
+                                bottom: point.bottom,
+                                right: point.right
+                            }}
+                            className="lg:hidden absolute w-3 h-3 bg-red-500 rounded-full -translate-x-1/2 -translate-y-1/2 animate-pulse" />
+                    ))}
                 </div>
 
                 {/* Eléments à droite */}

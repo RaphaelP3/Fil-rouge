@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
-import { bodyPoints } from "../data/bodyData";
+import { useEffect, useState } from "react";
 import corpsOeilNu from "../assets/corps-peau.png";
 
 
 export const Body = () => {
-
+    const [bodyPoints, setBodyPoints] = useState([]);
     const [partieActive, setPartieActive] = useState(null);
+
+
     const gauche = [
         "Tête",
         "Epaule",
@@ -25,6 +26,13 @@ export const Body = () => {
         "Genou",
         "Jambe",
     ]
+
+    useEffect(() => {
+        fetch("/data/AnatomieData.json")
+            .then((response) => response.json())
+            .then((data) => setBodyPoints(data.bodyPoints))
+            .catch((error) => console.error(error));
+    }, []);
 
     return (
         <div className="flex flex-col w-full max-w-7xl mx-auto gap-12">
@@ -59,13 +67,13 @@ export const Body = () => {
                     {bodyPoints
                         .filter((point) => gauche.includes(point.nom))
                         .map((point) => (
-                            <h3
+                            <h1
                                 key={point.nom}
                                 onClick={() => setPartieActive(point)}
                                 className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover"
                             >
                                 {point.nom}
-                            </h3>
+                            </h1>
                         ))}
                 </div>
 
@@ -96,13 +104,13 @@ export const Body = () => {
                     {bodyPoints
                         .filter((point) => droite.includes(point.nom))
                         .map((point) => (
-                            <h3
+                            <h1
                                 key={point.nom}
                                 onClick={() => setPartieActive(point)}
                                 className="hidden lg:inline-block cursor-pointer transition-all duration-300 hover:scale-110 hover:text-hover"
                             >
                                 {point.nom}
-                            </h3>
+                            </h1>
                         ))}
                 </div>
 
@@ -115,7 +123,7 @@ export const Body = () => {
             {/*Modal*/}
             {partieActive && (
                 <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50" onClick={() => setPartieActive(null)}>
-                    <div className=" bg-white rounded-xl p-6 w-[90%] max-w-md shadow-xl" onClick={(e) => e.stopPropagation()}>
+                    <div className="  bg-white rounded-xl p-6 w-[90%] max-w-md shadow-xl" onClick={(e) => e.stopPropagation()}>
                         <p className="mb-6">
                             {partieActive.description || "Description à venir."}
                         </p>
@@ -127,3 +135,4 @@ export const Body = () => {
         </div>
     );
 };
+

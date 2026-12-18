@@ -16,6 +16,8 @@ import { Skeleton } from './pages/Skeleton'
 import { Bskeleton } from './pages/Bskeleton'
 import { Organs } from './pages/Organs'
 import { Diseases } from './pages/Diseases'
+import { Quizz } from './pages/Quizz'
+import { QuizzBody } from './pages/QuizzBody'
 
 function App() {
   return (
@@ -34,12 +36,12 @@ function App() {
             <Route path="/bskeleton" element={<Bskeleton/>}/>
             <Route path="/organs" element={<Organs/>}/>
             <Route path="/diseases" element={<Diseases/>}/>
-
+            <Route path="/quizz" element={<Quizz/>}/>
+            <Route path="/quizzbody" element={<QuizzBody/>}/>
           </Routes>
         </main>
         <Footer/>
       </div>
   )
 }
-
 export default App

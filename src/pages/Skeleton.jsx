@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
-import { squelettePoints } from "../data/bodyData";
+import { useEffect, useState } from "react";
 import squelette from "../assets/corps-squelette.png";
 
 export const Skeleton = () => {
-
+    const [squelettePoints, setSquelettePoints] = useState([]);
     const [partieActive, setPartieActive] = useState(null);
     const gauche = [
         "Crâne",
@@ -26,6 +25,13 @@ export const Skeleton = () => {
         "Rotule",
         "Tibia",
     ]
+
+    useEffect(() => {
+        fetch("/data/AnatomieData.json")
+            .then((response) => response.json())
+            .then((data) => setSquelettePoints(data.squelettePoints))
+            .catch((error) => console.error(error));
+    }, []);
 
     return (
         <div className="flex flex-col w-full max-w-7xl mx-auto gap-12">

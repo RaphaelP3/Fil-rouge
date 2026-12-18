@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
-import { backSquelettePoints } from "../data/bodyData";
+import { useEffect, useState } from "react";
 import squeletteDos from "../assets/corps-squelette-dos.png";
 
 export const Bskeleton = () => {
-
+    const [backSquelettePoints, setBackSquelettePoints] = useState([]);
     const [partieActive, setPartieActive] = useState(null);
     const gauche = [
         "Vertèbres cervicales",
@@ -16,6 +15,13 @@ export const Bskeleton = () => {
         "Sacrum",
         "Calcanéum",
     ]
+
+    useEffect(() => {
+        fetch("/data/AnatomieData.json")
+            .then((response) => response.json())
+            .then((data) => setBackSquelettePoints(data.backSquelettePoints))
+            .catch((error) => console.error(error));
+    }, []);
 
     return (
         <div className="flex flex-col w-full max-w-7xl mx-auto gap-12">
@@ -97,7 +103,7 @@ export const Bskeleton = () => {
 
             </div>
             <div className="flex flex-col md:flex-row w-full justify-center items-center gap-12 md:gap-24">
-                <Link to="/skeleton"><button className="w-52 p-2 h-auto border-none rounded-[50px] bg-text-footer-second_button text-2xl text-white shadow-form transition hover:bg-gray-400 hover:scale-110 cursor-pointer">Vue de dos</button></Link>
+                <Link to="/skeleton"><button className="w-52 p-2 h-auto border-none rounded-[50px] bg-text-footer-second_button text-2xl text-white shadow-form transition hover:bg-gray-400 hover:scale-110 cursor-pointer">Vue de face</button></Link>
                 <button className="w-52 p-2 h-auto border-none rounded-[50px] bg-button text-2xl text-white shadow-form transition hover:bg-hover hover:scale-110 cursor-pointer">Voir le quizz</button>
             </div>
             {/*Modal*/}

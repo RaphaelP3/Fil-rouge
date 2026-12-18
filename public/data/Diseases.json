@@ -1,0 +1,164 @@
+{
+    "cardiovasculaires": [
+        {
+            "nom": "Hypertension artérielle",
+            "description": "L'hypertension artérielle est l'augmentation élevée de la pression sur les parois des artères. Quand elle est trop forte et chronique, cela augmente les risques de développer des cardio-neuro-vasculaire. On considère une personne en état d'hypertension lorsque cette dernière dépasse 140 mmHg en pression artérielle systolique et 90 en pression artérielle diastolique."
+        },
+        {
+            "nom": "Infarctus du myocarde",
+            "description": "L'infarctus du myocarde, aussi appelé crise cardiaque, survient lorsqu'une artère qui alimente le cœur se bouche, empêchant le sang de circuler normalement. Une partie du muscle cardiaque n'est alors plus suffisamment alimentée en oxygène. Une prise en charge rapide est essentielle pour limiter les dommages et améliorer les chances de guérison."
+        },
+        {
+            "nom": "AVC",
+            "description": "L'accident vasculaire cérébral (AVC) survient lorsqu'une partie du cerveau n'est plus correctement alimentée en sang, soit à cause d'un caillot qui bloque une artère, soit à cause de la rupture d'un vaisseau sanguin. Cela peut entraîner une paralysie, des difficultés à parler ou une perte de la vision. Une prise en charge rapide est essentielle pour limiter les séquelles."
+        },
+        {
+            "nom": "Insuffisance cardiaque",
+            "description": "L'insuffisance cardiaque est une maladie qui se produit lorsque le cœur ne parvient plus à pomper suffisamment de sang pour répondre aux besoins de l'organisme. Elle peut provoquer un essoufflement, une fatigue importante ou un gonflement des jambes. Un traitement adapté permet de soulager les symptômes et de ralentir l'évolution de la maladie."
+        },
+        {
+            "nom": "Athérosclérose",
+            "description": "L'athérosclérose est une maladie qui se caractérise par l'accumulation de dépôts de graisse sur les parois des artères. Avec le temps, ces dépôts rétrécissent les artères et gênent la circulation du sang. Cette maladie augmente le risque de développer des problèmes cardiovasculaires comme un infarctus du myocarde ou un accident vasculaire cérébral (AVC)."
+        }
+    ],
+    "cancers": [
+        {
+            "nom": "Seins",
+            "description": "Le cancer du sein est une maladie qui se développe lorsque certaines cellules du sein se multiplient de manière anormale et forment une tumeur. C'est le cancer le plus fréquent chez la femme, mais il peut aussi toucher les hommes, plus rarement. Un dépistage précoce permet souvent d'améliorer les chances de guérison."
+        },
+        {
+            "nom": "Poumons",
+            "description": "Le cancer du poumon est une maladie qui apparaît lorsque des cellules des poumons se développent de façon incontrôlée et forment une tumeur. Il est souvent lié au tabagisme, mais peut également toucher des personnes non-fumeuses. Plus il est détecté tôt, plus les traitements ont de chances d'être efficaces."
+        },
+        {
+            "nom": "Colorectal",
+            "description": "Le cancer colorectal est une maladie qui touche le côlon ou le rectum lorsque des cellules se multiplient de manière anormale et forment une tumeur. Il se développe souvent à partir de petits polypes présents dans l'intestin. Un dépistage régulier permet de détecter la maladie à un stade précoce et d'améliorer les chances de guérison."
+        },
+        {
+            "nom": "Leucémie",
+            "description": "La leucémie est un cancer du sang qui affecte les cellules produites par la moelle osseuse, en particulier les globules blancs. Ces cellules anormales se multiplient rapidement et empêchent les cellules saines de fonctionner correctement. Les traitements varient selon le type de leucémie et permettent, dans de nombreux cas, de contrôler la maladie."
+        },
+        {
+            "nom": "Prostate",
+            "description": "Le cancer de la prostate est une maladie qui se développe lorsque des cellules de la prostate se multiplient de manière anormale et forment une tumeur. Il touche principalement les hommes de plus de 50 ans et évolue souvent lentement. Lorsqu'il est détecté précocement, les traitements permettent généralement d'obtenir de bons résultats."
+        }
+    ],
+    "infections": [
+        {
+            "nom": "Grippe",
+            "description": "La grippe est une maladie infectieuse causée par un virus qui touche principalement les voies respiratoires. Elle provoque généralement de la fièvre, une grande fatigue, des courbatures et de la toux. La plupart des personnes guérissent en quelques jours, mais des complications peuvent survenir chez les personnes les plus fragiles."
+        },
+        {
+            "nom": "Covid 19",
+            "description": "Le COVID-19 est une maladie infectieuse causée par le coronavirus SARS-CoV-2. Elle se transmet principalement par les gouttelettes respiratoires et peut provoquer de la fièvre, de la toux, une perte du goût ou de l'odorat, ainsi que des difficultés à respirer. La majorité des personnes guérissent sans complication, mais certaines peuvent développer une forme grave de la maladie."
+        },
+        {
+            "nom": "VIH",
+            "description": "Le VIH (virus de l'immunodéficience humaine) est un virus qui attaque progressivement le système immunitaire, chargé de défendre l'organisme contre les infections. Sans traitement, il peut évoluer vers le sida, une forme avancée de la maladie. Les traitements actuels permettent de contrôler efficacement le virus et de vivre longtemps avec une bonne qualité de vie."
+        },
+        {
+            "nom": "Tuberculose",
+            "description": "La tuberculose est une maladie infectieuse causée par une bactérie qui touche le plus souvent les poumons. Elle se transmet par l'air lorsqu'une personne malade tousse, éternue ou parle. Sans traitement, elle peut entraîner de graves complications, mais elle peut être guérie grâce à une prise en charge adaptée."
+        },
+        {
+            "nom": "Paludisme",
+            "description": "Le paludisme est une maladie infectieuse causée par un parasite transmis à l'être humain par la piqûre de certains moustiques. Il provoque généralement de la fièvre, des frissons, des maux de tête et une grande fatigue. Sans traitement rapide, il peut entraîner des complications graves, en particulier chez les jeunes enfants et les personnes fragiles."
+        },
+        {
+            "nom": "Hépatite B",
+            "description": "L'hépatite B est une maladie infectieuse causée par un virus qui s'attaque au foie. Elle se transmet principalement par le sang ou lors de rapports sexuels non protégés. Si certaines personnes guérissent spontanément, d'autres développent une infection chronique pouvant entraîner des complications du foie. Un vaccin permet de prévenir efficacement cette maladie."
+        }
+    ],
+    "neurologiques": [
+        {
+            "nom": "Alzheimer",
+            "description": "La maladie d'Alzheimer est une maladie neurodégénérative qui affecte progressivement le cerveau. Elle entraîne des troubles de la mémoire, des difficultés à raisonner et une perte progressive de l'autonomie. Bien qu'il n'existe pas encore de traitement curatif, une prise en charge adaptée permet d'améliorer la qualité de vie des personnes atteintes."
+        },
+        {
+            "nom": "Parkinson",
+            "description": "La maladie de Parkinson est une maladie neurodégénérative qui touche principalement les zones du cerveau responsables des mouvements. Elle provoque des tremblements, une raideur musculaire et une lenteur des mouvements. Les traitements disponibles permettent de réduire les symptômes et d'améliorer le quotidien des personnes atteintes."
+        },
+        {
+            "nom": "Sclérose en plaques",
+            "description": "La sclérose en plaques est une maladie chronique dans laquelle le système immunitaire attaque la gaine qui protège les nerfs du cerveau et de la moelle épinière. Elle peut provoquer des troubles de la vision, des difficultés à marcher, de la fatigue ou des problèmes d'équilibre. Les traitements permettent de ralentir l'évolution de la maladie et de limiter les poussées."
+        },
+        {
+            "nom": "Épilepsie",
+            "description": "L'épilepsie est une maladie neurologique qui se caractérise par des crises provoquées par une activité électrique anormale dans le cerveau. Selon les personnes, ces crises peuvent entraîner des convulsions, une perte de connaissance ou des absences de quelques secondes. Un traitement adapté permet, dans la plupart des cas, de réduire ou de prévenir les crises."
+        }
+    ],
+    "endocriniens": [
+        {
+            "nom": "Diabète de type 2",
+            "description": "Le diabète de type 2 est une maladie chronique qui se caractérise par un taux de sucre trop élevé dans le sang. Il apparaît lorsque l'organisme n'utilise plus correctement l'insuline ou n'en produit pas suffisamment. Sans prise en charge, il peut entraîner des complications touchant le cœur, les reins, les yeux ou les nerfs."
+        },
+        {
+            "nom": "Obésité",
+            "description": "L'obésité est une maladie chronique qui se caractérise par une accumulation excessive de graisse dans l'organisme, pouvant avoir des conséquences sur la santé. Elle augmente le risque de développer des maladies comme le diabète, l'hypertension artérielle ou certaines maladies cardiovasculaires. Une prise en charge associant une alimentation équilibrée, une activité physique régulière et un suivi médical permet d'améliorer la santé et la qualité de vie."
+        },
+        {
+            "nom": "Hyperthyroïdie",
+            "description": "L'hyperthyroïdie est une maladie qui se produit lorsque la glande thyroïde fabrique une quantité excessive d'hormones. Cette production trop importante accélère le fonctionnement de l'organisme et peut provoquer une perte de poids, des palpitations, une nervosité ou une fatigue importante. Des traitements adaptés permettent généralement de contrôler efficacement la maladie."
+        }
+    ],
+    "respiratoires": [
+        {
+            "nom": "Asthme",
+            "description": "L'asthme est une maladie chronique des voies respiratoires qui provoque une inflammation des bronches. Cette inflammation peut entraîner des difficultés à respirer, une toux, une respiration sifflante ou une sensation d'oppression dans la poitrine. Un traitement adapté permet généralement de bien contrôler la maladie."
+        },
+        {
+            "nom": "Pneumonie",
+            "description": "La pneumonie est une infection des poumons causée par des bactéries, des virus ou plus rarement des champignons. Elle provoque une inflammation des alvéoles pulmonaires, entraînant de la fièvre, de la toux, des difficultés à respirer et parfois des douleurs dans la poitrine. Un traitement adapté permet généralement de guérir la maladie, mais certaines personnes peuvent développer des complications."
+        },
+        {
+            "nom": "Bronchopneumonie chronique obstructive",
+            "description": "La bronchopneumopathie chronique obstructive (BPCO) est une maladie chronique des poumons qui gêne progressivement la circulation de l'air dans les voies respiratoires. Elle est le plus souvent liée au tabagisme et provoque un essoufflement, une toux persistante et une production excessive de mucus. Bien qu'elle ne puisse pas être guérie, les traitements et l'arrêt du tabac permettent de ralentir son évolution et d'améliorer la qualité de vie."
+        }
+    ],
+    "psychiques": [
+        {
+            "nom": "Dépression",
+            "description": "La dépression est une maladie qui affecte durablement l'humeur, les émotions et le comportement. Elle se manifeste notamment par une tristesse persistante, une perte d'intérêt pour les activités du quotidien, une grande fatigue ou des difficultés à se concentrer. Une prise en charge adaptée, associant un suivi psychologique, des traitements ou les deux, permet souvent d'améliorer l'état de santé."
+        },
+        {
+            "nom": "Troubles anxieux généralisés",
+            "description": "Le trouble anxieux généralisé est une maladie qui se caractérise par une inquiétude excessive et difficile à contrôler dans la vie quotidienne. Cette anxiété peut s'accompagner de nervosité, de fatigue, de difficultés à dormir ou à se concentrer. Un accompagnement psychologique et, si nécessaire, un traitement médicamenteux permettent généralement de réduire les symptômes."
+        },
+        {
+            "nom": "Trouble bipolaire",
+            "description": "Le trouble bipolaire est une maladie mentale qui provoque une alternance de périodes de grande excitation ou d'euphorie et de périodes de profonde dépression. Ces changements d'humeur peuvent avoir un impact important sur la vie quotidienne et les relations avec les autres. Un traitement adapté et un suivi médical permettent de stabiliser la maladie et d'améliorer la qualité de vie."
+        },
+        {
+            "nom": "Schizophrénie",
+            "description": "La schizophrénie est une maladie mentale chronique qui affecte la façon de penser, de ressentir et de percevoir la réalité. Elle peut provoquer des hallucinations, des idées délirantes, des difficultés à organiser ses pensées ou un repli sur soi. Une prise en charge précoce, associant traitements et accompagnement, permet de mieux contrôler les symptômes et de favoriser l'autonomie."
+        }
+    ],
+    "autoimmunes": [
+        {
+            "nom": "Polyarthrite rhumanoïde",
+            "description": "La polyarthrite rhumatoïde est une maladie chronique dans laquelle le système immunitaire attaque les articulations par erreur. Elle provoque des douleurs, des gonflements et une raideur, en particulier au niveau des mains et des pieds. Une prise en charge précoce permet de soulager les symptômes, de limiter les lésions des articulations et d'améliorer la qualité de vie."
+        },
+        {
+            "nom": "Lupus",
+            "description": "Le lupus est une maladie chronique dans laquelle le système immunitaire s'attaque aux tissus et aux organes de l'organisme. Elle peut toucher la peau, les articulations, les reins, le cœur ou d'autres organes, avec des symptômes qui varient selon les personnes. Les traitements permettent de contrôler la maladie, de réduire les poussées et de limiter les complications."
+        },
+        {
+            "nom": "Maladie coeliaque",
+            "description": "La maladie cœliaque est une maladie chronique dans laquelle le système immunitaire réagit de manière anormale au gluten, une protéine présente dans certaines céréales comme le blé, l'orge et le seigle. Cette réaction endommage l'intestin grêle et peut provoquer des troubles digestifs, de la fatigue ou des carences nutritionnelles. Un régime strict sans gluten permet de contrôler la maladie et de retrouver un bon état de santé."
+        }
+    ],
+    "digestif": [
+        {
+            "nom": "Ulcère gastrique",
+            "description": "L'ulcère gastrique est une plaie qui se forme sur la paroi interne de l'estomac. Il est souvent causé par une infection due à une bactérie ou par la prise prolongée de certains médicaments anti-inflammatoires. Il peut provoquer des douleurs à l'estomac, des brûlures ou des nausées. Un traitement adapté permet généralement de favoriser la guérison et de prévenir les complications."
+        },
+        {
+            "nom": "Maladie de Crohn",
+            "description": "La maladie de Crohn est une maladie chronique qui provoque une inflammation du tube digestif. Elle peut entraîner des douleurs abdominales, des diarrhées, une fatigue importante et une perte de poids. Bien qu'il n'existe pas de traitement curatif, une prise en charge adaptée permet de contrôler les symptômes et de limiter les poussées."
+        },
+        {
+            "nom": "Reflux gastro-oesophagien",
+            "description": "Le reflux gastro-œsophagien (RGO) est une maladie qui se produit lorsque le contenu acide de l'estomac remonte dans l'œsophage. Il provoque le plus souvent des brûlures d'estomac et des remontées acides, notamment après les repas ou en position allongée. Des changements dans les habitudes de vie et des traitements adaptés permettent généralement de soulager les symptômes."
+        }
+    ]
+}

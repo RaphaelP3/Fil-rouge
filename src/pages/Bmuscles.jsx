@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
-import { backMusclesPoints } from "../data/bodyData";
+import { useEffect, useState } from "react";
 import musclesDos from "../assets/corps-muscles-dos.png";
 
 export const Bmuscles = () => {
-
+    const [backMusclesPoints, setBackMusclesPoints] = useState([]);
     const [partieActive, setPartieActive] = useState(null);
     const gauche = [
         "Sterno-cléido-mastoïdien",
@@ -19,6 +18,13 @@ export const Bmuscles = () => {
         "Biceps crural",
         "Tendon d'Achille"
     ]
+
+    useEffect(() => {
+        fetch("/data/AnatomieData.json")
+            .then((response) => response.json())
+            .then((data) => setBackMusclesPoints(data.backMusclesPoints))
+            .catch((error) => console.error(error));
+    }, []);
 
 
     return (
@@ -101,7 +107,7 @@ export const Bmuscles = () => {
 
             </div>
             <div className="flex flex-col md:flex-row w-full justify-center items-center gap-12 md:gap-24">
-                <Link to="/muscles"><button className="w-52 p-2 h-auto border-none rounded-[50px] bg-text-footer-second_button text-2xl text-white shadow-form transition hover:bg-gray-400 hover:scale-110 cursor-pointer">Vue de dos</button></Link>
+                <Link to="/muscles"><button className="w-52 p-2 h-auto border-none rounded-[50px] bg-text-footer-second_button text-2xl text-white shadow-form transition hover:bg-gray-400 hover:scale-110 cursor-pointer">Vue de face</button></Link>
                 <button className="w-52 p-2 h-auto border-none rounded-[50px] bg-button text-2xl text-white shadow-form transition hover:bg-hover hover:scale-110 cursor-pointer">Voir le quizz</button>
             </div>
             {/*Modal*/}
@@ -109,7 +115,7 @@ export const Bmuscles = () => {
                 <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50" onClick={() => setPartieActive(null)}>
                     <div className=" bg-white rounded-xl p-6 w-[90%] max-w-md shadow-xl" onClick={(e) => e.stopPropagation()}>
                         <p className="mb-6">
-                            {partieActive.description || "Description à venir."}
+                            {partieActive.description}
                         </p>
                         <button onClick={() => setPartieActive(null)} className="px-4 py-2 bg-button text-white rounded-lg cursor-pointer">Fermer
                         </button>

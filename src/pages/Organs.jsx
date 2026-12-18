@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
-import { organesPoints } from "../data/bodyData";
+import { useEffect, useState } from "react";
 import organes from "../assets/corps-organes.png";
 
 export const Organs = () => {
-
+    const [organesPoints, setOrganesPoints] = useState([]);
     const [partieActive, setPartieActive] = useState(null);
     const gauche = [
         "Poumon",
@@ -20,6 +19,13 @@ export const Organs = () => {
         "Vésicule biliaire",
         "Gros intestin"
     ]
+
+    useEffect(() => {
+        fetch("/data/AnatomieData.json")
+            .then((response) => response.json())
+            .then((data) => setOrganesPoints(data.organesPoints))
+            .catch((error) => console.error(error));
+    }, []);
 
     return (
         <div className="flex flex-col w-full max-w-7xl mx-auto gap-12">

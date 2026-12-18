@@ -1,10 +1,9 @@
 import { Link } from "react-router-dom";
-import { useState } from "react";
-import { musclesPoints } from "../data/bodyData";
+import { useEffect, useState } from "react";
 import muscles from "../assets/corps-muscles.png";
 
 export const Muscles = () => {
-
+    const [musclesPoints, setMusclesPoints] = useState([]);
     const [partieActive, setPartieActive] = useState(null);
     const gauche = [
         "Orbiculaire de l'oeil",
@@ -18,6 +17,13 @@ export const Muscles = () => {
         "Abdominaux",
         "Jambier antérieur"
     ]
+
+    useEffect(() => {
+        fetch("/data/AnatomieData.json")
+            .then((response) => response.json())
+            .then((data) => setMusclesPoints(data.musclesPoints))
+            .catch((error) => console.error(error));
+    }, []);
 
     return (
         <div className="flex flex-col w-full max-w-7xl mx-auto gap-12">
