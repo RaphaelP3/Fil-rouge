@@ -11,10 +11,10 @@ export default function Footer() {
                 </div>
             </div>
             <div className='hidden md:flex flex-col text-white text-2xl'>
-                <Link>Accueil</Link>
-                <Link>Anatomie</Link>
-                <Link>Pathologies</Link>
-                <Link>Quizz</Link>
+                <Link to="/">Accueil</Link>
+                <Link to="/anatomy">Anatomie</Link>
+                <Link to="/diseases">Pathologies</Link>
+                <Link to="/quizz">Quizz</Link>
             </div>
             <div className='flex flex-col md:flex-row text-white gap-2 md:gap-6'>
                 <Link>Sources</Link>
