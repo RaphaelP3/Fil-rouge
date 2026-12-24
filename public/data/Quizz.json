@@ -43,6 +43,28 @@
                     "correcte": true 
                 }
             ] 
+        }, 
+              {
+            "id": 9,
+            "question" : "3. Comment s'appelle l'intersection entre le bras et la main ?",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 10,
+                    "texte": "Le coude",
+                    "correcte": false
+                },
+                {
+                    "id" : 11,
+                    "texte": "Le poignet",
+                    "correcte": true
+                },
+                {
+                    "id" :12,
+                    "texte": "Le genou",
+                    "correcte": false
+                }
+            ] 
         }
     ]
 }
