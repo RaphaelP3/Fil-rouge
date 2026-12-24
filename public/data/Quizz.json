@@ -109,6 +109,28 @@
                     "correcte": true
                 }
             ] 
+        }, 
+              {
+            "id": 21,
+            "question" : "6. Quelle est l'organe de l'olfaction ? ",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 22,
+                    "texte": "Le nez",
+                    "correcte": true
+                },
+                {
+                    "id" : 23,
+                    "texte": "L'oreile",
+                    "correcte": false
+                },
+                {
+                    "id" :24,
+                    "texte": "La langue",
+                    "correcte": false
+                }
+            ] 
         }
     ]
 }
