@@ -65,6 +65,28 @@
                     "correcte": false
                 }
             ] 
+        },
+              {
+            "id": 13,
+            "question" : "4. Qu'est ce qui permet à la jambe de se plier ? ",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 14,
+                    "texte": "Le genou",
+                    "correcte": true
+                },
+                {
+                    "id" : 15,
+                    "texte": "La cheville",
+                    "correcte": false
+                },
+                {
+                    "id" :16,
+                    "texte": "Le secondus",
+                    "correcte": false
+                }
+            ] 
         }
     ]
 }
