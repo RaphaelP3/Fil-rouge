@@ -87,6 +87,28 @@
                     "correcte": false
                 }
             ] 
+        }, 
+              {
+            "id": 17,
+            "question" : "5. Quelle est la partie la plus basse du corps humain ? ",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 18,
+                    "texte": "La jambe",
+                    "correcte": false
+                },
+                {
+                    "id" : 19,
+                    "texte": "Le manubrium",
+                    "correcte": false
+                },
+                {
+                    "id" : 20,
+                    "texte": "Le pied",
+                    "correcte": true
+                }
+            ] 
         }
     ]
 }
