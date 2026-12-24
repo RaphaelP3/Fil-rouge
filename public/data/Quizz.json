@@ -21,6 +21,28 @@
                     "correcte": false
                 }
             ] 
+        }, 
+               {
+            "id": 5,
+            "question" : "2. Combien de doigts, mains et pieds compris, possèdent l'être humain ? ",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 6,
+                    "texte": "10",
+                    "correcte": false
+                },
+                {
+                    "id" : 7,
+                    "texte": "30",
+                    "correcte": false
+                },
+                {
+                    "id" :8,
+                    "texte": "20",
+                    "correcte": true 
+                }
+            ] 
         }
     ]
 }
