@@ -131,6 +131,50 @@
                     "correcte": false
                 }
             ] 
+        }, 
+             {
+            "id": 25,
+            "question" : "7. Quelle est le nom du cinquième doits de la main ? ",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 26,
+                    "texte": "L'annulaire",
+                    "correcte": false
+                },
+                {
+                    "id" : 27,
+                    "texte": "L'auriculaire",
+                    "correcte": true
+                },
+                {
+                    "id" :28,
+                    "texte": "Le majeur",
+                    "correcte": false
+                }
+            ] 
+        }, 
+             {
+            "id": 29,
+            "question" : "8. Quel est l'autre nom que l'on peut donner à la poitrine ? ",
+            "type" : "solo", 
+            "reponses" : [
+                {
+                    "id" : 30,
+                    "texte": "L'abdomen",
+                    "correcte": false
+                },
+                {
+                    "id" : 31,
+                    "texte": "Le triceps",
+                    "correcte": false
+                },
+                {
+                    "id" :32,
+                    "texte": "Le thorax",
+                    "correcte": true
+                }
+            ] 
         }
     ]
 }
